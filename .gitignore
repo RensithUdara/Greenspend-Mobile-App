@@ -43,7 +43,4 @@ app-example
 .fastshot-logs/
 examples/
 CLAUDE.md
-.env
-.env.*
-.env.local
-.env.production
+config.bat
